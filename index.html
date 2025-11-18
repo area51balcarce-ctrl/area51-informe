@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Informe de Diagnóstico - AREA 51</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      font-size: 14px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 18px;
+      text-transform: uppercase;
+      margin-top: 5px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .header img {
+      height: 80px;
+    }
+    .header .telefono {
+      text-align: right;
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .seccion-titulo {
+      font-weight: bold;
+      margin-top: 20px;
+      text-decoration: underline;
+    }
+    label {
+      display: inline-block;
+      margin: 5px 0;
+    }
+    input[type="text"],
+    input[type="date"],
+    input[type="tel"],
+    textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 4px;
+      margin-top: 3px;
+    }
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+    .fila {
+      display: flex;
+      gap: 10px;
+    }
+    .col {
+      flex: 1;
+    }
+    .pregunta {
+      margin-top: 10px;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    .opciones {
+      margin-left: 15px;
+      margin-bottom: 10px;
+    }
+    .firma-container {
+      margin-top: 40px;
+      width: 100%;
+    }
+    #signature-pad {
+      border: 2px solid #000;
+      width: 100%;
+      height: 200px;
+      border-radius: 6px;
+      background: white;
+      touch-action: none;
+    }
+    button {
+      margin-top: 20px;
+    }
+
+    @media print {
+      body {
+        margin: 10mm;
+      }
+      button {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO CON LOGO + TELEFONO -->
+  <div class="header">
+    <img src="https://i.imgur.com/qW3bMA7.jpeg" alt="Logo AREA 51">
+    <div class="telefono">
+      <div>WhatsApp</div>
+      <div>(02266) 464931</div>
+    </div>
+  </div>
+
+  <h1>ARREGLO, TESTEO Y/O LIMPIEZA DE CONSOLAS Y DUALSHOCKS – PC – NOTEBOOKS</h1>
+
+  <!-- Datos principales -->
+  <div class="fila">
+    <div class="col">
+      <label>Fecha:
+        <input type="date" name="fecha">
+      </label>
+    </div>
+  </div>
+
+  <div class="fila">
+    <div class="col">
+      <label>Nombre y Apellido del Cliente/a:
+        <input type="text" name="cliente">
+      </label>
+    </div>
+  </div>
+
+  <div class="fila">
+    <div class="col">
+      <label>Dirección:
+        <input type="text" name="direccion">
+      </label>
+    </div>
+    <div class="col">
+      <label>Teléfono:
+        <input type="tel" name="telefono">
+      </label>
+    </div>
+  </div>
+
+  <!-- Equipo -->
+  <div class="seccion-titulo">
+    TESTEO Y DIAGNÓSTICO DEL EQUIPO
+  </div>
+
+  <div class="fila">
+    <div class="col">
+      <label>Tipo de equipo (Consola / Dualshock / PC / Notebook):
+        <input type="text" name="equipo">
+      </label>
+    </div>
+  </div>
+
+  <div class="fila">
+    <div class="col">
+      <label>Modelo:
+        <input type="text" name="modelo">
+      </label>
+    </div>
+  </div>
+
+  <label>Descripción del problema al momento de la consulta:
+    <textarea name="problema"></textarea>
+  </label>
+
+  <label>Diagnóstico (detalle técnico de la falla encontrada):
+    <textarea name="diagnostico"></textarea>
+  </label>
+
+  <label>Conclusión:
+    <textarea name="conclusion"></textarea>
+  </label>
+
+  <!-- Preguntas de verificación -->
+  <div class="seccion-titulo">
+    PREGUNTAS DE VERIFICACIÓN
+  </div>
+
+  <div class="pregunta">
+    ¿La consola/dualshock – PC – notebook fue testeada con anterioridad por un profesional?
+  </div>
+  <div class="opciones">
+    <label><input type="radio" name="testeada"> Sí</label>
+    <label><input type="radio" name="testeada"> No</label>
+  </div>
+
+  <div class="pregunta">
+    ¿La consola/dualshock – PC – notebook fue abierta con anterioridad por alguien no profesional?
+  </div>
+  <div class="opciones">
+    <label><input type="radio" name="abierta"> Sí</label>
+    <label><input type="radio" name="abierta"> No</label>
+  </div>
+
+  <div class="pregunta">
+    ¿Sufrió golpes intensos?
+  </div>
+  <div class="opciones">
+    <label><input type="radio" name="golpes"> Sí</label>
+    <label><input type="radio" name="golpes"> No</label>
+  </div>
+
+  <div class="pregunta">
+    ¿Se realizaron limpiezas con anterioridad?
+  </div>
+  <div class="opciones">
+    <label><input type="radio" name="limpieza"> Sí</label>
+    <label><input type="radio" name="limpieza"> No</label>
+  </div>
+
+  <div class="pregunta">
+    ¿Tiene pensado vender el equipo?
+  </div>
+  <div class="opciones">
+    <label><input type="radio" name="venta"> Sí</label>
+    <label><input type="radio" name="venta"> No</label>
+  </div>
+
+<p>
+    El cliente confirma que los datos expresados a AREA 51 al momento de entregar la consola/dualshock/PC/notebook son <strong>REALES</strong>. 
+    La empresa no se hace responsable por problemas causados por otros a la consola, solo se hace responsable de la situación a mejorar al momento de la consulta.
+</p>
+
+  <!-- FIRMA SOLO DEL TÉCNICO -->
+  <div class="firma-container">
+    <label><strong>Firma del Técnico</strong></label>
+    <canvas id="signature-pad"></canvas>
+    <button onclick="limpiarFirma()">Borrar Firma</button>
+  </div>
+
+  <br><br>
+  <button onclick="window.print()">Imprimir / Guardar como PDF</button>
+
+<script>
+const canvas = document.getElementById("signature-pad");
+const ctx = canvas.getContext("2d");
+
+let dibujando = false;
+
+function getPos(e){
+  const rect = canvas.getBoundingClientRect();
+  if(e.touches){
+      return {
+          x: e.touches[0].clientX - rect.left,
+          y: e.touches[0].clientY - rect.top
+      };
+  }
+  return { x: e.offsetX, y: e.offsetY };
+}
+
+canvas.addEventListener("mousedown", e=>{
+  dibujando = true;
+  const p = getPos(e);
+  ctx.moveTo(p.x, p.y);
+});
+
+canvas.addEventListener("mousemove", e=>{
+  if(!dibujando) return;
+  const p = getPos(e);
+  ctx.lineTo(p.x, p.y);
+  ctx.stroke();
+});
+
+canvas.addEventListener("mouseup", ()=> dibujando=false);
+canvas.addEventListener("mouseleave", ()=> dibujando=false);
+
+canvas.addEventListener("touchstart", e=>{
+  e.preventDefault();
+  dibujando = true;
+  const p = getPos(e);
+  ctx.moveTo(p.x, p.y);
+});
+
+canvas.addEventListener("touchmove", e=>{
+  e.preventDefault();
+  if(!dibujando) return;
+  const p = getPos(e);
+  ctx.lineTo(p.x, p.y);
+  ctx.stroke();
+});
+
+canvas.addEventListener("touchend", ()=> dibujando=false);
+
+function limpiarFirma(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+}
+</script>
+
+</body>
+</html>
